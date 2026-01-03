@@ -1,0 +1,16 @@
+<VBox alignment="CENTER" spacing="20"
+      stylesheets="@style.css"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.mavelop.Login">
+
+    <VBox styleClass="card" spacing="15" maxWidth="320">
+        <Label text="Mavelop Login" styleClass="title"/>
+
+        <TextField fx:id="username" promptText="Username"/>
+        <PasswordField fx:id="password" promptText="Password"/>
+
+        <Button text="Connexion" onAction="#handleLogin"/>
+
+        <Label fx:id="errorLabel" textFill="#ff4d88"/>
+    </VBox>
+</VBox>

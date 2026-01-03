@@ -1,0 +1,9 @@
+<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml" fx:controller="com.mavelop.Login">
+    <Label text="Connexion" style="-fx-font-size: 24px;"/>
+    <TextField fx:id="username" promptText="Nom d'utilisateur"/>
+    <PasswordField fx:id="password" promptText="Mot de passe"/>
+    <Button text="Se connecter" onAction="#handleLogin"/>
+    <Label fx:id="errorLabel" textFill="red"/>
+</VBox>
+
+

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>facebook -connexion ou insciption</title>
+  <link rel="stylesheet" href="./assets/style1.css">
+</head>
+
+<body>
+  <div class="container">
+    <div>
+      <input type="text" placeholder="Adresse e-mail ou numéro de tél">
+    </div>
+
+    <div>
+      <input type="password" placeholder="mot de passe">
+    </div>
+
+    <div>
+      <button>Se connecter </button>
+    </div>
+
+    <div>
+      <a href="#">mot de passe oublié ?</a>
+    </div>
+    <hr>
+
+    <div class="bouton-creation">
+      <button class="green-button">créer un nouveau compte</button>
+    </div>
+  </div>
+</body>
+
+</html>

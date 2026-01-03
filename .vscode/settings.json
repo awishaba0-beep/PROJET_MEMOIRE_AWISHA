@@ -1,0 +1,13 @@
+{
+    "java.project.sourcePaths": [
+        "src\\main\\java"
+    ],
+    "java.project.referencedLibraries": [
+        "lib\\postgresql-42.7.8.jar",
+        "lib\\javase-3.5.3.jar",
+        "lib\\core-3.5.3.jar",
+        "c:\\Users\\hp\\Documents\\Projet_Memoir_Awisha\\Projet_Memoir_Awisha\\Projet_Memoir_Awisha\\lib\\javase-3.5.3.jar",
+        "c:\\Users\\hp\\Documents\\Projet_Memoir_Awisha\\Projet_Memoir_Awisha\\Projet_Memoir_Awisha\\lib\\postgresql-42.7.8.jar",
+        "c:\\Users\\hp\\Documents\\Projet_Memoir_Awisha\\Projet_Memoir_Awisha\\Projet_Memoir_Awisha\\lib\\core-3.5.3.jar"
+    ]
+}
